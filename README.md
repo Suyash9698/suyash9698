@@ -1,38 +1,37 @@
-<img src="https://i.pinimg.com/originals/36/2d/5c/362d5c55859146c0c7debfca296ad321.gif" width="100%" height="100px">
+# Suyash Khare
 
-<h1 align="center">Hi 👋, I'm Suyash</h1>
-<h3 align="center">Software Engineer @ Oleria | Building Scalable Systems with Go, Java & Distributed Architecture</h3>
+Backend engineer at **Oleria** (identity security), Bengaluru.
 
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9d21233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
+I build distributed systems in Java and Python: Kafka pipelines, and graph and search backends on AWS. For the last year a lot of my work has been about AI agents: giving them safe access to data through MCP, and showing what they can reach inside a company.
 
-- 🔭 I'm currently working at **Oleria** as a **Software Engineer**
+### Work highlights
 
-- 🌱 I'm currently learning **GoLang, Kubernetes, AWS Cost Optimization**
+- **MCP layer for an AI copilot.** Lets the copilot query security data safely. It handles schema discovery, checks every SQL query before it runs, and keeps access read-only.
+- **Agent Blast Radius Time Machine.** Pick an AI agent or service account and see everything it could reach in the last 30 days.
+- **What-if engine.** Shows the blast radius of a permission change before anyone approves it.
+- **Kafka remediation workflows** that push changes to Neo4j, RDS and OpenSearch.
+- **Credential rotation platform** for 15+ credential types. A new type plugs in without touching the core flow.
+- **Logging migration** from Datadog to self-hosted Elasticsearch and Kibana. Cost went from about $15K to $500 a month.
 
-- 💬 Ask me about **Go, Java, Spring Boot, Distributed Systems, AWS, Docker & Kubernetes**
+### Projects
 
-- 📫 How to reach me **suyashkhareji@gmail.com**
+- **[Distributed Messaging System](https://github.com/Suyash9698/Distributed-Messaging-System-with-RabbitMQ)**: a 3-node RabbitMQ cluster with quorum queues, sharded routing, retries with dead-letter queues, Redis rate limiting and Prometheus metrics.
+- **[Hybrid PIR Model](https://github.com/Suyash9698/Hybrid_PIR_Model)**: private information retrieval that mixes coded and uncoded storage.
+- **AI Incident Investigator** (in progress): an agent that investigates production alerts across logs, metrics and traces, finds the root cause, and is scored on injected faults.
 
-- 📄 Know about my experiences: Ex-TCS Digital
+### Tech
 
-- ⚡ Fun fact **I write clean code, but my debugger loves making me doubt myself. 😅🔍**
+- **Languages:** Java, Python, SQL, C++
+- **Backend:** Spring Boot, Kafka, Redis, Postgres, Neo4j, OpenSearch, Elasticsearch
+- **Cloud:** AWS, Docker, Kubernetes
+- **AI:** MCP, LLM tool calling, AI agents, RAG
 
+### Background
 
+- M.Tech in Computer Science, IIIT Hyderabad (2023 to 2025)
+- Systems Engineer, TCS Digital (2021 to 2022)
+- Knight on LeetCode, Expert on Codeforces, 4 star on CodeChef
 
+### Contact
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=suyash9698&label=Profile%20views&color=0e75b6&style=flat" alt="suyash9698" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=suyash9698" alt="suyash9698" /></a> </p>
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left"><a href="https://linkedin.com/in/suyash-khare-b02031283/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a><a href="https://fb.com/profile.php?id=100094370736459" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="facebook" height="30" width="40" /></a><a href="https://www.hackerrank.com/profile/2023202017_suyas" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="hackerrank" height="30" width="40" /></a></p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=suyash9698&show_icons=true&locale=en&layout=compact" alt="suyash9698" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=suyash9698&show_icons=true&locale=en" alt="suyash9698" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=suyash9698&" alt="suyash9698" /></p>
+[LinkedIn](https://www.linkedin.com/in/suyashkhare9698) · suyashkhareji@gmail.com
