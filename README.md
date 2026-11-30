@@ -11,7 +11,7 @@ I build distributed systems in Java and Python: Kafka pipelines, and graph and s
 - **What-if engine.** Shows the blast radius of a permission change before anyone approves it.
 - **Kafka remediation workflows** that push changes to Neo4j, RDS and OpenSearch.
 - **Credential rotation platform** for 15+ credential types. A new type plugs in without touching the core flow.
-- **Logging migration** from Datadog to self-hosted Elasticsearch and Kibana. Cost went from about $15K to $500 a month.
+- **Observability migration** from Datadog to Kibana (logs), Grafana (metrics, dashboards, alerts) and OpenReplay (RUM). Cost went from about $15K to $500 a month.
 
 ### Projects
 
