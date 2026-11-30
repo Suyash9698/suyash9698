@@ -16,21 +16,22 @@ I build distributed systems in Java and Python: Kafka pipelines, and graph and s
 ### Projects
 
 - **[Distributed Messaging System](https://github.com/Suyash9698/Distributed-Messaging-System-with-RabbitMQ)**: a 3-node RabbitMQ cluster with quorum queues, sharded routing, retries with dead-letter queues, Redis rate limiting and Prometheus metrics.
-- **[Hybrid PIR Model](https://github.com/Suyash9698/Hybrid_PIR_Model)**: private information retrieval that mixes coded and uncoded storage.
+- **[Hybrid PIR Model](https://github.com/Suyash9698/Hybrid_PIR_Model)**: a Go prototype of hybrid private information retrieval (PIR) storage: full replicas plus Reed-Solomon coded shards, with download cost measured against theory.
 - **AI Incident Investigator** (in progress): an agent that investigates production alerts across logs, metrics and traces, finds the root cause, and is scored on injected faults.
 
 ### Tech
 
-- **Languages:** Java, Python, SQL, C++
+- **Languages:** Java, Python, Go, SQL, C++
 - **Backend:** Spring Boot, Kafka, Redis, Postgres, Neo4j, OpenSearch, Elasticsearch
 - **Cloud:** AWS, Docker, Kubernetes
 - **AI:** MCP, LLM tool calling, AI agents, RAG
 
 ### Background
 
-- M.Tech in Computer Science, IIIT Hyderabad (2023 to 2025)
+- M.Tech in Computer Science and Information Security, IIIT Hyderabad (2023 to 2025)
 - Systems Engineer, TCS Digital (2021 to 2022)
 - Knight on LeetCode, Expert on Codeforces, 4 star on CodeChef
+- IEEE paper: [Hand Gesture Identification System Using Convolutional Neural Networks](https://ieeexplore.ieee.org/document/9670906) (AIMV 2021)
 
 ### Contact
 
